@@ -1,10 +1,6 @@
 [![Stand With Palestine](https://raw.githubusercontent.com/22mahmoud/StandWithPalestine/main/public/StandWithPalestine.svg)](https://standwithpalestine.vercel.app)
 <h1 align="center"> Hi there! 👋 I'm Laraib Ali</h1>
-<h2 align="center">About Me 💻</h2><p align="center">I am a passionate and motivated learner currently pursuing an **AI & Data Science course at SMIT**. I have a background in **Frontend Development and MERN Stack technologies**, with knowledge of HTML, CSS, JavaScript, Bootstrap, and React.js, along with an understanding of web development concepts.
-
-I have a strong interest in technology, software development, Artificial Intelligence, and Data Science. Currently, I am expanding my knowledge of Python, AI, and Data Science while strengthening my programming skills through hands-on practice and projects.
-
-I am eager to explore new technologies, build practical projects, gain real-world experience, and grow as a skilled **AI & Data Science professional with a strong foundation in Web Development**.</p>
+<h2 align="center">About Me 💻</h2><p align="center">I am a passionate and motivated learner with a background in **Frontend Development and MERN Stack technologies**. I have knowledge of HTML, CSS, JavaScript, Bootstrap, React.js, and web development fundamentals. Currently, I am pursuing **AI & Data Science at SMIT**, where I am expanding my knowledge of Python, Artificial Intelligence, and Data Science. I enjoy exploring new technologies, building practical projects, and continuously improving my technical skills. My goal is to combine my web development experience with AI and Data Science to grow as a skilled technology professional.</p>
 <!-- <img width="1584" height="396" alt="Laraib Ali" src="https://github.com/user-attachments/assets/b835c77e-f4df-4d32-979b-9589011a02d3" />  -->
 
 <p align="center"><a href="https://www.linkedin.com/in/laraib-ali-b0072b1b9/" target="_blank">
